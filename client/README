@@ -1,0 +1,50 @@
+# HomeEase – Home Service Booking Platform
+
+## About the Project
+HomeEase is a web-based platform that helps customers find and book home services, including electricians, plumbers, AC repair technicians, cleaning professionals, and appliance repair services.
+
+## Key Features
+- Customer and service provider registration and login
+- Service categories and service listings
+- Online service booking and cancellation
+- Provider job management and booking status updates
+- Customer reviews and ratings
+- Admin dashboard and service management
+- Provider assignment by the administrator
+- MongoDB Atlas database integration
+- Responsive user interface
+
+## Technology Stack
+- **Frontend:** React, Vite, CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas
+- **Authentication:** JSON Web Tokens (JWT)
+- **Libraries:** Axios, React Router, Lucide React
+
+## Run the Project
+
+### Backend
+Open a terminal in VS Code:
+
+```bash
+cd server
+npm install
+npm run dev
+```
+
+### Frontend
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Open the local URL displayed by Vite, usually `http://localhost:5173`.
+
+## Configuration
+Create `server/.env` with your own MongoDB connection string, JWT secret, port, and admin setup password. Never publish secret values or commit `.env` to GitHub.
+
+## Project Objective
+To provide a convenient platform for booking and managing reliable home maintenance services through a simple, user-friendly web application.
